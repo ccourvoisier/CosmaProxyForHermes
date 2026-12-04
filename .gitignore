@@ -1,0 +1,18 @@
+# Local credentials and runtime data
+cosma_config.json
+cosma_config.local.json
+.env
+.env.*
+*.log
+*.log.*
+*.pem
+*.key
+*.zip
+
+# Python and editor artifacts
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.DS_Store
